@@ -1,0 +1,15 @@
+print("Daily Spending Tracker")
+
+total = 0
+num_items = int(input("How many purchases did you make today? "))
+
+for i in range(num_items):
+    amount = float(input(f"Enter amount for purchase #{i + 1}: "))
+    total += amount
+
+print("Your total spending today is: $", total)
+
+if total > 100:
+    print("Warning: You spent more than $100 today.")
+else:
+    print("Good job staying under $100!")
